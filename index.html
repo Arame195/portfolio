@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0814" />
+  <meta name="description"
+    content="Portfolio of a web designer and developer. Modern websites with character, thoughtful UX and bold visual direction." />
+  <title>Portfolio — web design &amp; development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-line" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Портфолио, главная"><span class="brand-mark">↗</span><span
+        class="brand-word" data-i18n-html="brandWord">ПОРТФОЛИО<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#work" data-i18n="navWork">Проекты</a>
+      <a href="#reviews" data-i18n="navReviews">Отзывы</a>
+      <a href="#services" data-i18n="navServices">Услуги</a>
+      <a href="#about" data-i18n="navAbout">Обо мне</a>
+    </nav>
+    <div class="top-actions">
+      <div class="language-switch" role="group" aria-label="Website language">
+        <button type="button" data-lang="ru" aria-label="Russian" title="Русский" aria-pressed="false"><span
+            aria-hidden="true">🇷🇺</span></button>
+        <button type="button" data-lang="hy" aria-label="Հայերեն" title="Հայերեն" aria-pressed="false"><span
+            aria-hidden="true">🇦🇲</span></button>
+        <button type="button" data-lang="en" aria-label="English" title="English" aria-pressed="true"><span
+            aria-hidden="true">🇬🇧</span></button>
+      </div>
+      <a class="top-contact" href="#contact"><span data-i18n="letsTalk">Обсудим проект</span><i
+          aria-hidden="true">↗</i></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="availability">ВЕБ-ДИЗАЙН · РАЗРАБОТКА ·
+            3D</span></p>
+        <h1 data-i18n-html="heroTitle">Создаю сайты,<br />которые <em>запоминаются.</em></h1>
+        <p class="hero-lede" data-i18n="heroText">От структуры и визуального языка до готового сайта — с ясной подачей,
+          вниманием к деталям и своей интонацией.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work"><span data-i18n="seeWork">Смотреть
+              проекты</span><i aria-hidden="true">↗</i></a><a class="text-link" href="#about"><span
+              data-i18n="moreAbout">Немного обо мне</span><i aria-hidden="true">↓</i></a></div>
+        <div class="hero-footnote"><span class="scroll-cue"><span></span></span><span
+            data-i18n="scrollExplore">ПРОКРУТИТЕ, ЧТОБЫ ПОСМОТРЕТЬ РАБОТЫ</span></div>
+      </div>
+      <div class="hero-art reveal" id="hero-art"
+        aria-label="Трёхмерная композиция с дизайном сайта из присланного референса">
+        <div class="reference-frame">
+          <img src="assets/design-reference.webp"
+            alt="Тёмный сайт в фиолетовой палитре с крупной типографикой и объёмными панелями" fetchpriority="high" />
+        </div>
+        <div class="art-label"><span data-i18n="artLabel">ВИЗУАЛЬНОЕ НАПРАВЛЕНИЕ</span><span>01 — 03</span></div>
+        <div class="art-caption"><span class="art-caption-dot"></span><span data-i18n="artCaption">ДИЗАЙН · РАЗРАБОТКА ·
+            3D</span></div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="basedIn">НЕСКОЛЬКО КОНЦЕПТОВ · РАЗНЫЕ ХАРАКТЕРЫ</span><span
+          class="hero-bottom-center">✳</span><span data-i18n="bottomMark">ДИЗАЙН СНАЧАЛА. КОД СЛЕДОМ.</span></div>
+    </section>
+
+    <section class="proof-strip section-wrap" aria-label="Ключевые направления">
+      <div class="proof-item"><strong>03</strong><span data-i18n="proof1">концептуальных проекта</span></div>
+      <div class="proof-item"><strong>03</strong><span data-i18n="proof2">языка интерфейса</span></div>
+      <div class="proof-item"><strong>01</strong><span data-i18n="proof3">цель — ясный результат</span></div>
+      <div class="proof-note" data-i18n="proofNote">От первой идеи до сайта, готового к запуску.</div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="selectedWork">ПРИМЕРЫ РАБОТ</span></p>
+          <h2 data-i18n-html="workTitle">У каждой идеи<br />свой <em>голос.</em></h2>
+        </div>
+        <p class="section-intro" data-i18n="workIntro">Несколько проектов с разным визуальным характером.</p>
+      </div>
+      <!-- Замените src у изображений на фото работ, а href="#" — на ссылки на сайты. -->
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-visual"><img class="project-image" src="rolls-auto.png" alt="" loading="lazy" /></div>
+          <div class="project-meta">
+            <h3 data-i18n="projectMestoName">Сайт для автомобильной компании</h3><a class="project-site-button"
+              href="https://rolls-auto.ru" target="_blank" rel="noopener noreferrer"><span
+                data-i18n="viewSite">Посмотреть сайт</span><i aria-hidden="true">↗</i></a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual"><img class="project-image" src="homes.png" alt="" loading="lazy" /></div>
+          <div class="project-meta">
+            <h3 data-i18n="projectFormaName">Сайт для компании недвижимостей</h3><a class="project-site-button"
+              href="https://portfolio-tatyana.github.io/rolls-homes/" target="_blank" rel="noopener noreferrer"><span
+                data-i18n="viewSite">Посмотреть сайт</span><i aria-hidden="true">↗</i></a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual"><img class="project-image" src="kazan.png" alt="" loading="lazy" /></div>
+          <div class="project-meta">
+            <h3 data-i18n="projectSferaName">Сайт для кафе</h3><a class="project-site-button"
+              href="https://kazan-stavropol.github.io/-/" target="_blank" rel="noopener noreferrer"><span
+                data-i18n="viewSite">Посмотреть сайт</span><i aria-hidden="true">↗</i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials section-wrap" id="reviews">
+      <div class="section-heading reveal">
+        <div>
+          <h2 data-i18n-html="reviewsTitle">Отзывы<br /><em>клиентов.</em></h2>
+        </div>
+      </div>
+      <div class="testimonial-grid">
+        <figure class="testimonial-card reveal"><img class="testimonial-image" src="assets/review-tatyana.jpg"
+            data-i18n-alt="reviewAltTatyana" alt="Screenshot of Tatyana's review" loading="lazy" /></figure>
+        <figure class="testimonial-card reveal"><img class="testimonial-image" src="assets/review-ekaterina.jpg"
+            data-i18n-alt="reviewAltEkaterina" alt="Screenshot of Ekaterina's review" loading="lazy" /></figure>
+        <figure class="testimonial-card reveal"><img class="testimonial-image" src="assets/review-ksenia.jpg"
+            data-i18n-alt="reviewAltKsenia" alt="Screenshot of Ksenia's review" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <section class="statement section-wrap" id="about">
+      <div class="statement-mark reveal">01</div>
+      <div class="statement-content reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="approach">ПОДХОД</span></p>
+        <h2 data-i18n-html="statementTitle">Сначала — <em>смысл.</em><br />Затем — форма.</h2>
+        <p data-i18n="statementText">Сначала разбираюсь, что важно людям и бизнесу. Затем нахожу подходящую структуру,
+          визуальное направление и способ воплотить всё это в коде.</p><a class="text-link" href="#services"><span
+            data-i18n="howIWork">Этапы работы</span><i aria-hidden="true">↓</i></a>
+      </div>
+      <div class="statement-orbit" aria-hidden="true">
+        <div class="statement-ring"></div>
+        <div class="statement-star">✳</div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="whatIDo">ЧЕМ МОГУ ПОМОЧЬ</span></p>
+          <h2 data-i18n-html="servicesTitle">От первой идеи<br />до <em>запуска.</em></h2>
+        </div>
+        <p class="section-intro" data-i18n="servicesIntro">Вы можете прийти с готовым планом или только с идеей. Вместе
+          превратим её в рабочий сайт.</p>
+      </div>
+      <div class="service-list">
+        <div class="service-row reveal"><span class="service-num">01</span>
+          <div>
+            <h3 data-i18n="service1">Дизайн сайта</h3>
+            <p data-i18n="service1Text">Сценарии, структура страниц, визуальная система и адаптивные макеты.</p>
+          </div><span class="service-icon">↗</span>
+        </div>
+        <div class="service-row reveal"><span class="service-num">02</span>
+          <div>
+            <h3 data-i18n="service2">Разработка</h3>
+            <p data-i18n="service2Text">Быстрые, доступные и удобные сайты для телефонов и компьютеров.</p>
+          </div><span class="service-icon">↗</span>
+        </div>
+        <div class="service-row reveal"><span class="service-num">03</span>
+          <div>
+            <h3 data-i18n="service3">Анимация и 3D</h3>
+            <p data-i18n="service3Text">Живые детали, которые поддерживают историю бренда и не мешают навигации.</p>
+          </div><span class="service-icon">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-stamp" data-i18n-html="contactStamp" aria-hidden="true">
+        LET’S<br />MAKE<br /><em>GOOD</em><br />WORK.</div>
+      <div class="contact-content reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="nextStep">ОБСУДИМ ВАШУ ЗАДАЧУ?</span></p>
+        <h2 data-i18n-html="contactTitle">Есть хорошая<br /><em>идея?</em></h2>
+        <p data-i18n="contactText">Расскажите, что хотите создать — вместе определим следующий шаг.</p><a
+          class="button button-light" href="https://t.me/+79283880290"><span data-i18n="startConversation">Написать
+            о проекте</span><i>↗</i></a>
+      </div>
+      <div class="contact-footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">↗</span><span
+            class="brand-word" data-i18n-html="brandWord">ПОРТФОЛИО<span class="brand-dot">.</span></span></a><span
+          data-i18n="footerMade">ДИЗАЙН · РАЗРАБОТКА · 3D</span><a href="#home" class="back-top"><span
+            data-i18n="backTop">НАВЕРХ</span> ↑</a><span>© 2025—2026</span></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+
+</html>
